@@ -1,0 +1,221 @@
+{
+  "campusId": "meridian-demo",
+  "campusName": "Meridian College of Arts & Technology",
+  "shortName": "Meridian College",
+  "timezone": "Asia/Kolkata",
+  "hours": {
+    "open": "08:00",
+    "close": "18:00"
+  },
+  "delivery": {
+    "feePaise": 1000,
+    "freeAbovePaise": 19900,
+    "etaMin": 15,
+    "etaMax": 25
+  },
+  "breaks": [
+    {
+      "id": "tea",
+      "label": "Morning break",
+      "start": "10:30",
+      "end": "10:50"
+    },
+    {
+      "id": "lunch",
+      "label": "Lunch break",
+      "start": "13:00",
+      "end": "13:30"
+    },
+    {
+      "id": "evening",
+      "label": "Afternoon break",
+      "start": "15:30",
+      "end": "15:50"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "eng",
+      "name": "Engineering Block",
+      "floors": [
+        {
+          "id": "eng-g",
+          "name": "Ground floor",
+          "rooms": [
+            {
+              "id": "eng-g-lab-001",
+              "name": "Lab 001"
+            },
+            {
+              "id": "eng-g-room-002",
+              "name": "Room 002"
+            },
+            {
+              "id": "eng-g-room-003",
+              "name": "Room 003"
+            }
+          ]
+        },
+        {
+          "id": "eng-1",
+          "name": "First floor",
+          "rooms": [
+            {
+              "id": "eng-1-room-101",
+              "name": "Room 101"
+            },
+            {
+              "id": "eng-1-room-102",
+              "name": "Room 102"
+            },
+            {
+              "id": "eng-1-lab-103",
+              "name": "Lab 103"
+            }
+          ]
+        },
+        {
+          "id": "eng-2",
+          "name": "Second floor",
+          "rooms": [
+            {
+              "id": "eng-2-room-201",
+              "name": "Room 201"
+            },
+            {
+              "id": "eng-2-room-204",
+              "name": "Room 204"
+            },
+            {
+              "id": "eng-2-lab-205",
+              "name": "Lab 205"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science Block",
+      "floors": [
+        {
+          "id": "science-g",
+          "name": "Ground floor",
+          "rooms": [
+            {
+              "id": "science-g-room-001",
+              "name": "Room 001"
+            },
+            {
+              "id": "science-g-lab-004",
+              "name": "Lab 004"
+            },
+            {
+              "id": "science-g-room-006",
+              "name": "Room 006"
+            }
+          ]
+        },
+        {
+          "id": "science-1",
+          "name": "First floor",
+          "rooms": [
+            {
+              "id": "science-1-room-110",
+              "name": "Room 110"
+            },
+            {
+              "id": "science-1-lab-112",
+              "name": "Lab 112"
+            },
+            {
+              "id": "science-1-room-115",
+              "name": "Room 115"
+            }
+          ]
+        },
+        {
+          "id": "science-2",
+          "name": "Second floor",
+          "rooms": [
+            {
+              "id": "science-2-room-210",
+              "name": "Room 210"
+            },
+            {
+              "id": "science-2-lab-212",
+              "name": "Lab 212"
+            },
+            {
+              "id": "science-2-room-216",
+              "name": "Room 216"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "name": "Arts Block",
+      "floors": [
+        {
+          "id": "arts-g",
+          "name": "Ground floor",
+          "rooms": [
+            {
+              "id": "arts-g-room-001",
+              "name": "Room 001"
+            },
+            {
+              "id": "arts-g-studio-003",
+              "name": "Studio 003"
+            },
+            {
+              "id": "arts-g-room-005",
+              "name": "Room 005"
+            }
+          ]
+        },
+        {
+          "id": "arts-1",
+          "name": "First floor",
+          "rooms": [
+            {
+              "id": "arts-1-room-101",
+              "name": "Room 101"
+            },
+            {
+              "id": "arts-1-studio-104",
+              "name": "Studio 104"
+            },
+            {
+              "id": "arts-1-room-106",
+              "name": "Room 106"
+            }
+          ]
+        },
+        {
+          "id": "arts-2",
+          "name": "Second floor",
+          "rooms": [
+            {
+              "id": "arts-2-room-201",
+              "name": "Room 201"
+            },
+            {
+              "id": "arts-2-room-203",
+              "name": "Room 203"
+            },
+            {
+              "id": "arts-2-studio-207",
+              "name": "Studio 207"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inactiveRoomIds": [
+    "science-2-lab-212"
+  ]
+}
